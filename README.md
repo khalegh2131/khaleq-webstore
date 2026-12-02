@@ -31,25 +31,39 @@ The whole stack is owned by one repository. There is no CMS plugin to update, no
 
 ## Screenshots
 
-**Storefront** — the hero, live catalogue search and the category rail.
+All screenshots are taken from the English storefront at 1440 px.
 
-![Storefront home](docs/screenshots/home.png)
+**Storefront** — hero, live catalogue search and the category rail.
 
-**Product page** — SKU, live stock, tiered pricing, dimensions, bearing type and an SVG technical drawing.
-
-![Product page](docs/screenshots/product.png)
+![Storefront home](docs/screenshots/en-home.png)
 
 **Catalogue** — filtering by category, brand and price, with sorting and pagination over the full product set.
 
-![Catalogue](docs/screenshots/catalog.png)
+![Catalogue](docs/screenshots/en-catalog.png)
 
-**Technical journal** — long-form articles with reading time, tags and article structured data.
+**Category listing** — one part family, with its own copy and meta per locale.
 
-![Journal](docs/screenshots/blog.png)
+![Category listing](docs/screenshots/en-category.png)
 
-**English locale** — the same catalogue in LTR, fully translated.
+**Product page** — SKU, live stock, pricing tiers, dimensions, bearing type and an SVG technical drawing.
 
-![English locale](docs/screenshots/home-en.png)
+![Product page](docs/screenshots/en-product.png)
+
+**Request a quote** — the RFQ form that turns any part number into a tracked quotation.
+
+![Request a quote](docs/screenshots/en-quote.png)
+
+**Technical notes** — the journal index with reading time, tags and dates.
+
+![Technical notes](docs/screenshots/en-blog.png)
+
+**Article** — long-form technical writing with `Article` structured data.
+
+![Article](docs/screenshots/en-article.png)
+
+**Contact** — phone, WhatsApp, email and Telegram in the page body and the footer.
+
+![Contact](docs/screenshots/en-contact.png)
 
 ---
 

@@ -44,8 +44,12 @@ body {
   font-family: var(--font-sans);
   font-size: 15px;
   line-height: 1.75;
-  font-feature-settings: "ss01" on;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Persian digits only where the interface language is Persian. */
+html[lang="fa"] body {
+  font-feature-settings: "ss01" on;
 }
 
 h1,
